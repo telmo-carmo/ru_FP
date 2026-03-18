@@ -36,4 +36,6 @@ fn main() {
     for (a, b) in processed {
         println!("  Pair: ({:.1}°, {:.1}°)", a, b);
     }
+
+    
 }
