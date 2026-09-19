@@ -10,7 +10,7 @@ fn main() {
 
 */
 use itertools::Itertools; // Provides tuples() and more
-use tap::prelude::*;      // Provides .tap() and .pipe()
+use tap::prelude::*; // Provides .tap() and .pipe()
 
 fn process_functional(data: Vec<f64>) -> Vec<(f64, f64)> {
     data.into_iter()
@@ -33,7 +33,10 @@ fn main() {
     let processed = process_functional(raw_readings);
 
     println!("Final Paired Fahrenheit Readings:");
-    for (a, b) in processed {
-        println!("  Pair: ({:.1}°, {:.1}°)", a, b);
-    }
+    // for (a, b) in processed {
+    //     println!("  Pair: ({:.1}°, {:.1}°)", a, b);
+    // }
+    processed
+        .iter()
+        .for_each(|(a, b)| println!("  Pair: ({:.1}°, {:.1}°)", a, b));
 }
