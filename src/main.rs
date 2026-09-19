@@ -28,7 +28,7 @@ fn process_functional(data: Vec<f64>) -> Vec<(f64, f64)> {
 }
 
 fn main() {
-    let raw_readings = vec![22.0, 25.5, 999.9, 18.2, -100.0, 21.0, 19.5];
+    let raw_readings = vec![22.0, 25.5, 999.9, 18.2, -100.0, 21.0, 19.5, 23.4];
 
     let processed = process_functional(raw_readings);
 
