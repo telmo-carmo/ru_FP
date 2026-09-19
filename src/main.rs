@@ -55,4 +55,6 @@ fn main() {
     for (name, score) in std::iter::zip(&names, &scores) {
         println!("{} scored {}", name, score);
     }
+
+    
 }
